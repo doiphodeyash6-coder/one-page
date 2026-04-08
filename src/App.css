@@ -1,0 +1,72 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* HERO */
+.hero-section {
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  display: flex;
+  align-items: center;
+}
+
+/* SERVICES */
+/* SERVICES FIX */
+.services-section {
+  background: #0f172a;
+  padding: 80px 0;
+}
+
+.service-card {
+  background: rgba(255,255,255,0.08);
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  transition: 0.4s;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: white; /* ✅ TEXT FIX */
+}
+
+.service-card h5 {
+  color: white;
+}
+
+.service-card p {
+  color: #cbd5e1;
+}
+
+.service-card:hover {
+  transform: translateY(-15px) scale(1.03);
+  background: rgba(255,255,255,0.15);
+}
+/* CONTACT */
+.contact-section {
+  background: linear-gradient(135deg, #1e293b, #0f172a);
+}
+
+.contact-form input {
+  background: rgba(255,255,255,0.1);
+  border: none;
+  color: white;
+}
+
+.contact-form button {
+  background: #6366f1;
+  color: white;
+}
+
+.contact-form button:hover {
+  background: #4f46e5;
+}
+
+/* NAVBAR */
+.navbar {
+  background: rgba(0,0,0,0.5) !important;
+  backdrop-filter: blur(10px);
+}
+
+/* SMOOTH SCROLL */
+html {
+  scroll-behavior: smooth;
+}
